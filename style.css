@@ -1,0 +1,131 @@
+:root{
+  --verde-claro:#CACDA5;
+  --verde-medio:#99A285;
+  --verde-escuro:#4E4F3D;
+  --verde-petroleo:#636851;
+  --verde-oliva:#A3A277;
+  --verde-folha:#A0B179;
+
+  --bg: linear-gradient(135deg,var(--verde-claro),var(--verde-medio));
+  --text:white;
+  --card:#636851;
+  --section-dark:#4E4F3D;
+  --section-light:#A3A277;
+}
+
+/* 🌙 MODO ESCURO */
+body.dark{
+  --bg:#0f1410;
+  --text:#e6e6e6;
+  --card:#1f2a22;
+  --section-dark:#121a14;
+  --section-light:#1a241d;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Dancing Script', cursive;
+  transition:0.3s;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:rgba(78,79,61,0.9);
+  position:sticky;
+  top:0;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav ul li{
+  cursor:pointer;
+  font-size:20px;
+}
+
+nav ul li:hover{
+  color:var(--verde-folha);
+}
+
+/* BOTÃO DARK MODE */
+.dark-btn{
+  background:none;
+  border:2px solid white;
+  color:white;
+  padding:6px 10px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:18px;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+  url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1400&q=80');
+  background-size:cover;
+}
+
+/* SEÇÕES */
+section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.section-dark{
+  background:var(--section-dark);
+}
+
+.section-light{
+  background:var(--section-light);
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  width:250px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:scale(1.05);
+  background:var(--verde-folha);
+  color:black;
+}
+
+/* FOOTER */
+footer{
+  padding:30px;
+  text-align:center;
+  background:var(--section-dark);
+}

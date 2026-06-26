@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte - Futuro Sustentável</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <h1>Agro Forte</h1>
+
+  <ul>
+    <li onclick="scrollToSection('sobre')">Sobre</li>
+    <li onclick="scrollToSection('producao')">Produção</li>
+    <li onclick="scrollToSection('futuro')">Futuro</li>
+  </ul>
+
+  <!-- BOTÃO MODO ESCURO -->
+  <button onclick="toggleDarkMode()" class="dark-btn">🌙</button>
+</nav>
+
+<div class="hero">
+  <h2>Equilíbrio entre Produção e Meio Ambiente</h2>
+  <p>O agro forte do futuro é sustentável, tecnológico e respeita a natureza</p>
+</div>
+
+<section id="sobre" class="section-dark">
+  <h2>Sobre o Agro Sustentável</h2>
+  <p>O equilíbrio entre produção e meio ambiente é essencial para garantir um futuro seguro.</p>
+</section>
+
+<section id="producao" class="section-light">
+  <h2>Produção Inteligente</h2>
+
+  <div class="cards">
+    <div class="card">🌱 Agricultura Sustentável</div>
+    <div class="card">🚜 Tecnologia no Campo</div>
+    <div class="card">💧 Uso consciente da água</div>
+    <div class="card">🌎 Redução de impacto ambiental</div>
+  </div>
+</section>
+
+<section id="futuro" class="section-dark">
+  <h2>Futuro Sustentável</h2>
+  <p>O futuro depende do equilíbrio entre crescimento econômico e preservação ambiental.</p>
+</section>
+
+<footer>
+  <p>Agro Forte © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
